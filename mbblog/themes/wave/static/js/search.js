@@ -8,7 +8,6 @@ function initLunr() {
     $.getJSON("/hugo-theme-wave/bower_components/lunr.js/PagesIndex.json")
         .done(function(index) {
             pagesIndex = index;
-            console.log("index:", pagesIndex);
 
             // Set up lunrjs by declaring the fields we use
             // Also provide their boost level for the ranking
@@ -32,7 +31,7 @@ function initLunr() {
         })
         .fail(function(jqxhr, textStatus, error) {
             var err = textStatus + ", " + error;
-            console.error("Error getting Hugo index flie:", err);
+            console.error("Error getting Hugo index file:", err);
         });
 }
 
